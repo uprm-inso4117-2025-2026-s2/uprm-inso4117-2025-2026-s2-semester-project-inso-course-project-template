@@ -1,0 +1,356 @@
+= Lecture Topic Task (LTT) tracker
+:toc:
+:sectnums:
+
+== Purpose
+
+This document is a centralized LTT tracker file to document completed, reserved, and upcoming LTT topics, where contributors update and propose new Lecture Topic Tasks (LTTs).
+
+This document:
+
+- Archives completed lecture topic tasks accompanied by a brief summary of the artifact.
+
+- Lists all reserved LTTs to prevent task duplication and loss of effort.
+
+- Proposes new, relevant LTTs that follow the approved structure (see `documentation\LectureTopicTasks\LTTFramework.adoc`).
+
+== Scope
+
+This document serves as the centralized registry for all Lecture Topic Tasks (LTTs) related to the Cafeteria Ordering System project. The scope encompasses:
+
+- *Completed LTTs*: Documentation of all successfully delivered lecture topic tasks, including their deliverables and the evidence supporting their completion.
+
+- *Reserved LTTs*: Tasks that have been claimed and are currently in progress, preventing duplicate efforts and ensuring efficient resource allocation across the team.
+
+- *Proposed LTTs*: New tasks identified as relevant and valuable to the project that align with the established LTT framework and project objectives.
+
+- *Lifecycle Tracking*: Systematic monitoring of LTTs throughout their complete lifecycle, from proposal through completion, ensuring visibility and accountability.
+
+== Lecture Topic Tasks
+
+=== Completed Lecture Topic Tasks
+
+==== LTT-01-(issue-23): Defining Test Types (functional & non-functional)
+
+*Lecture Topic:* Defining Test Types (functional & non-functional)
+
+*Deliverables:*
+
+- Types and definitions of tests to be used
+
+- Examples of usage within the system
+
+- Requirements required for each test type
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Brings to light the "what", "why", and "how" of each test type
+
+==== LTT-02-(issue-28): Define Test Automation Approach
+
+*Lecture Topic:* Define Test Automation Approach
+
+*Deliverables:*
+
+- Strategy of automation implementation
+
+- Explicit definition of Phases
+
+- Clear understanding of automation approach
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Documents and plans the use of automated testing where necessary
+
+==== LTT-03-(issue-30): Defining Testing Strategy Scope Items
+
+*Lecture Topic:* Defining Testing Strategy Scope Items
+
+*Deliverables:*
+
+- Insight of in-scope & out-of-scope items and tests
+
+- Definition of testing boundaries and constraints
+
+- Knowledge of systems to be covered by testing strategy
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* determines which elements are included or excluded from the testing scope
+
+==== LTT-04-(issue-35): Defect Management approach and defect
+
+*Lecture Topic:* Defect Management approach and defect
+
+*Deliverables:*
+
+- Definition of guidelines & procedures when encountering a defect
+
+- Definition of risk severity
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Provides a systematic approach to defect management
+
+==== LTT-05-(issue-52): Define Test Environment
+
+*Lecture Topic:* Define Test Environment
+
+*Deliverables:*
+
+- Clear identification of the tools and means to execute testing
+
+- Definition of test data requirements
+
+- Identification of constrains and limitations imposed by the environment
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Provides insight of the tools, means, constrains, and limitations of the test environment
+
+==== LTT-06-(issue-75): Define Project's Test Strategy Objective
+
+*Lecture Topic:* Define Project's Test Strategy Objective
+
+*Deliverables:*
+
+- High level view of test strategy objectives
+
+- Identification and definition of business and quality goals
+
+- Introspective into the CI and system stability relationship
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Aligns test planning activities with overall project goals
+
+==== LTT-07-(issue-76): Define Test Estimations and Test Schedule
+
+*Lecture Topic:* Define Test Estimations and Test Schedule
+
+*Deliverables:*
+
+- Clear and established testing effort estimates
+
+- Comprehensive test schedule
+
+- Identification of resource allocation
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Provides test schedule aligned with the project's timeline
+
+==== LTT-08-(issue-93): Identify Risks to be Addressed (Risk-Based Test Planning)
+
+*Lecture Topic:* Identify Risks to be Addressed (Risk-Based Test Planning)
+
+*Deliverables:*
+
+- Risk Register section for the Test Strategy/Test Plan artifacts.
+
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Identifies and documents testing-relevant project risks
+
+==== LTT-09-(issue-247): Applying Hoare Logic to testClientInitialization
+
+*Lecture Topic:* Applying Hoare Logic to testClientInitialization()
+
+*Deliverables:*
+
+- Formal proof that the triple {P}S{Q} holds and total correctness
+
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* provides a formal proof of the method that shows that for any state satisfying precondition P, executing testClientInitialization() is guaranteed to produce a state satisfying postcondition Q
+
+==== LTT-19-(issue-293): Mutation Testing Analysis for Order Processing Logic
+
+*Lecture Topic:* Mutation Testing
+
+*Deliverables:*
+
+- Structured analysis of mutation testing principles
+- Application of mutation testing to Order Processing Logic
+- Identification of weaknesses revealed by surviving mutants
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* provides a theoretical analysis of mutation testing that demonstrates how introducing small changes in Order Processing Logic can evaluate the sensitivity of the test suite and reveal weaknesses in test coverage
+
+==== LTT-20-(issue-414): Design of Possible Mutants for Stripe Payment Workflow
+
+*Lecture Topic:* Design of Possible Mutants for Stripe Payment Workflow
+
+*Deliverables:*
+
+- Document describing the Stripe payment workflow.
+- List of possible mutants with their expected detection.
+- Suggested test cases for edge cases, failures, and invalid states.
+
+*Evidence:* Associated Asciidoc file and pull request linked to issue
+
+*Justification:* provides a structured approach to identify potential faults in the Stripe payment workflow, ensuring payment validation, payment confirmation, and error handling are correctly implemented and reliably tested.
+
+==== LTT-21-(issue-396): BDD Specification for Menu Browsing Flow
+
+*Lecture Topic:* Behavior-Driven Specification
+
+*Deliverables:*
+
+- Five BDD acceptance scenarios covering core and edge behaviors
+- Requirement-to-scenario traceability mapping
+- Clearly defined acceptance criteria
+- A reusable structure for future automated testing
+
+*Evidence:* Associated Gherkin files and AsciiDoc file and pull request linked to issue
+
+*Justification:* Applies Behavior-Driven Development by defining clear, user-centered acceptance scenarios for the Menu Browsing Flow, ensuring alignment between requirements and implementation while supporting traceability and future automated testing.
+
+==== LTT-22-(issue-415): Load and Performance Testing of Payment Screen
+
+*Lecture Topic:* Load and Performance Testing
+
+*Deliverables:*
+
+- json document with testing approach and results of load and performance testing of the payment screen, includes:
+- Description of testing setup using a mock payment service to simulate backend behavior
+- Explanation of test scenarios (single-user, expected load, and stress conditions)
+- Collected metrics including response time, latency, throughput, and failure rate
+- Observations on system responsiveness, reliability, and behavior under increasing load
+- Identification of any delays, failures, or performance degradation
+
+*Evidence:* Associated AsciiDoc report and pull request linked to issue
+
+*Justification:* Evaluates how the payment system behaves under different levels of usage to ensure it remains responsive and reliable during typical cafeteria operations and identifies potential limitations under high load conditions
+
+==== LTT-21-(issue-380): Testing Order State Transition Validity in Staff Operations
+
+*Lecture Topic:* Order State Transition Testing
+
+*Deliverables:*
+- Identification of all possible order states
+- Definition of state transitions (valid and invalid)
+- Creation of a state transition table
+- Design of test cases covering all transitions
+- Boundary and edge case scenarios
+- Discussion of workflow consistency and system integrity
+- Evaluation of testing challenges related to state-based systems
+
+*Evidence:* Associated AsciiDoc file (LectureTopicTasks/OrderStateTransitionTesting.adoc) and pull request linked to issue
+
+*Justification:* Ensures that the order lifecycle is consistent and adheres to defined workflow rules, preventing invalid state transitions and maintaining system integrity in the Staff Operations context of the Cafeteria Ordering System.
+
+==== LTT-23-(issue-400): Mutation Testing for Homepage Filtering and Display Logic
+
+*Lecture Topic:* Mutation Testing
+
+*Deliverables:*
+
+- Structured mutation testing analysis of homepage filtering and display logic
+- Five controlled mutations applied to homepage search and category filtering behavior
+- Documentation of mutation results, detected incorrect behaviors and filtering observations
+- Identification of testing gaps and suggested improvements for homepage validation
+
+*Evidence:* Associated AsciiDoc file, test case, test report and pull request linked to issue
+
+*Justification:* Evaluates the sensitivity of homepage filtering and display logic to small logic changes by applying controlled mutations and validating whether incorrect behavior becomes detectable during execution.
+
+==== Issue #647 - Fuzzing Strategy for Web Interface Validation
+==== Issue #646 - Property-Based Testing for Order Validation
+==== Issue #645 - Static Typing Usage in Core Domain Concepts
+
+*Assignee:* @aryamdiaz
+
+*Work completed:*
+- Added Section 4.10 Fuzzing to the Milestone 3 documentation.
+- Updated the clean documentation file without tags.
+- Updated the changes documentation file using the green tag for newly added content.
+- Documented fuzzed input examples such as empty strings, very long text values, invalid quantities, malformed payment values, and unexpected symbols.
+- Described expected system behavior when invalid inputs are submitted through the web interface.
+- Connected the strategy to the Fuzzing Book methodology for testing web applications with generated or unexpected inputs.
+- Added Section 4.8 Property Based Testing to the Milestone 3 documentation.
+- Updated the clean documentation file without tags.
+- Updated the changes documentation file using the green tag for newly added content.
+- Documented meaningful properties related to order validation, including non-negative totals, non-empty valid orders, valid item quantities, and invalid menu item IDs.
+- Explained how generated test cases help reveal edge cases across many possible order inputs.
+- Added Section 4.9 Types to the Milestone 3 documentation.
+- Updated the clean documentation file without tags.
+- Updated the changes documentation file using the green tag for newly added content.
+- Included a TypeScript example using `Order`, `OrderItem`, `MenuItem`, `PaymentMethod`, and `OrderStatus`.
+- Explained how static typing improves clarity, maintainability, and function behavior.
+
+*Status:* Ready for review.
+
+=== Reserved Lecture Topic Tasks
+
+==== LTT-09-(issue-29): Define and Establish Test Reporting Principles (GerardoSotoRios)
+
+==== LTT-10-(issue-113): Define Entry, Exit, and Stop Testing Criteria Across All Test Phases (devlin-hahn04)
+
+==== LTT-11-(issue-114): Define Test Case Design Methodology and Authoring Guidelines (devlin-hahn04)
+
+==== LTT-12-(issue-118): Research and Develop Behavior Driven Development (reinaldo-martinez1)
+
+==== LTT-13-(issue-128): Retesting & Regression Approach (kevinlara1)
+
+==== LTT-14-(issue-130): Define Frontend Testing Assumptions, Constraints, and Critical Flows (Osvaldoo1414)
+
+==== LTT-15-(issue-134): Define Testing Methodology (Top-Down / Bottom-Up / Risk-Based) (kian-robert)
+
+==== LTT-16-(issue-139): Define Performance Testing Strategy (aryamdiaz)
+
+==== LTT-17-(issue-140): Define Test-Driven Development Approach (JorgeDeLeonOrama)
+
+==== LTT-19-(issue-387): Backend/Docs Cleanup - (LTT: Test Planning) (LuisJCruz)
+
+=== Proposed Lecture Topic Tasks
+
+==== Template:
+
+==== LTT-#: [Title]
+
+*Deliverables:*
+
+- 
+
+- 
+
+- 
+
+
+*Evidence:* 
+
+*Justification:* 
+
+==== LTT-#: Property Based testing approach
+
+*Deliverables:*
+
+- Comprehensive guide on Property based testing
+
+- Examples of Property based testing on cafeteria system
+
+- Importance of property based system
+
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Provides the methodology and  means to perform Property Based Testing
+
+==== LTT-#: Debugging approach
+
+*Deliverables:*
+
+- Comprehensive guide on debugging for both front-end & back-end
+
+- Debugging tools 
+
+- Importance of debugging
+
+
+*Evidence:* Associated AsciiDoc file and pull request linked to issue
+
+*Justification:* Provides the means and approach to debug code cleanly

@@ -1,0 +1,77 @@
+= Read Before Testing
+Author: Jorge L. De León Orama
+
+== Overview
+This document provides guidelines for creating and documenting test cases and test reports. It defines the required workflow developers must follow, including ID generation, file naming conventions, template usage, tracker updates, and the required structure for test case and test report documentation.
+
+== Read Carefully
+A test report documents the outcome of a test execution. This implies the following:
+
+* Every time a developer runs a test, they must create a corresponding test report.
+* Any issue that involves running tests but does not include the respective test report will not be approved until the report is provided.
+* Creating issues solely for the purpose of generating test reports without executing a test is not allowed.
+* If a developer runs a test and it fails, they must still generate a test report indicating that the test failed.
+** If the developer modifies the script or test case and reruns the test multiple times, a new test report must be created for each execution.
+** A test passing or failing does not justify bypassing test reporting or modifying an existing test report.
+
+== Creating Test Cases or Test Reports
+Anyone that creates a test case or test report *must* follow this sequence of events:
+
+. Generate file ID following the format `<type>-<feature>-<name>`.
+* Follow the ID generation guide found within: `src/tests/id_generation_guide.pdf`
+. Verify the next available ID number by reviewing the corresponding tracker, as specified in the ID generation guide.
+. Name the file using the correct naming convention.
+* Test cases must be named using the format: `<TestCaseID>_<descriptive_name>.<extension>`.
+** Each test case must follow the established format, where the required sections are included as comments and the structure aligns with the corresponding test script.
+** The Test Case extension is to be determined by the developer to ensure compatibility between the test case and its related test script files.
+* Test Reports must be named: `<TestReportID>_<descriptive_name>.adoc`
+. Create the test file using the appropriate template.
+* Test Cases must use the template located at `src/tests/test_case_template.ts` as a reference structure.
+* Test Reports must use the template located at `src/tests/test_report_template.adoc`.
+. Fill out the required sections of the template.
+* Test Cases must include all sections defined in the Test Case Design Format.
+* Test Reports must include all sections defined in the Test Report Design Format.
+. Update the corresponding tracker with the new entry.
+* Add the new Test Case ID, description, and its linked script file to the Test Case Tracker found in `src/tests/trackers/test_case_tracker.adoc`
+* Add the new Test Report ID, description, and its linked script file to the Test Report Tracker found in `src/tests/trackers/test_report_tracker.adoc`
+. Verify that the ID, file name, and tracker entry match and follow the established conventions before committing the file.
+
+== Test Case Design Format
+Each test case must contain the following, as specified within `documentation/QualityAssurance/Test_Plan/test_strategy/define_test_case_design.adoc`:
+
+. File must use the following naming convention `<TestCaseID>_<descriptive_name>.<needed_extension>`
+* To identify the Test Case ID, refer to the following document:
+`src/tests/id_generation.pdf`
+. Title
+. Author
+. Description
+. Preconditions
+. Test Data
+. Test Steps
+. Expected Results
+. Reviewed By
+
+=== Test Case Template
+Test cases must use the template located at src/tests/test_case_template.ts as a reference structure.
+
+====
+*Note:* If there are any uncertainties, refer to the document found within the following directory: `documentation/QualityAssurance/Test_Plan/test_strategy/define_test_case_design.adoc`
+====
+
+<<<
+
+== Test Report Design Format
+Each test report must contain the following, as specified within `documentation/QualityAssurance/Test_Plan/test_strategy/Defining_and_Establishing_Test_Reporting_Principles.adoc`:
+
+. Must be an AsciiDoc file and must be named as `<TestReportID>_<descriptive_name>.adoc`
+* To identify the Test Report ID, refer to the following document:
+`src/tests/id_generation.pdf`
+. Title
+. Author
+. Test Report ID
+. Test being reported (include test type)
+. Description of what passed/failed
+. Pass/Fail Status
+
+=== Test Report Template
+Test report must use the template located at `src/tests/test_report_template.adoc`
