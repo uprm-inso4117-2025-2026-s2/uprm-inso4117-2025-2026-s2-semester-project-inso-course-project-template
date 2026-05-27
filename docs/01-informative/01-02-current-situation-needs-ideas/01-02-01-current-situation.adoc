@@ -1,0 +1,80 @@
+==== 1.2.1
+
+===== Current Situation
+
+This section describes how information about local sports events in Puerto Rico is currently produced, circulated, and consulted before assuming the existence of any centralized coordination mechanism.
+
+People who follow local sports commonly depend on multiple independent information sources at the same time. Information about schedules, scores, standings, postponements, and live game developments is distributed across league websites, social media pages, sports reporters, livestream comment sections, community accounts, and informal reposts.
+
+The information environment varies significantly between leagues, schools, municipalities, and sports categories. Some organizations publish structured updates regularly, while others rely almost entirely on manual posts through social media.
+
+This description is based on project research involving observation of local league pages, social media updates, standings publications, and score-reporting practices.
+
+====== Information Sources in the Current Environment
+
+Sports information is commonly encountered through:
+
+* official league websites
+* school athletic program pages
+* Facebook and Instagram posts
+* livestream descriptions and comments
+* sports reporters and photographers
+* community sports pages
+* reposted score graphics
+* third-party sports platforms
+
+Different sources often prioritize different goals. Some focus on rapid updates during games, while others focus on publishing finalized results after review.
+
+====== Fragmentation of Information
+
+Information related to the same sporting event is frequently divided across several independent locations.
+
+Observed situations include:
+
+* a league page publishing the final score hours after spectators already discussed the result on social media
+* team accounts posting score graphics without game time or venue information
+* standings images being uploaded separately from game results
+* reporters publishing inning-by-inning updates while official pages remain inactive
+* livestream chats reporting score changes before any official publication occurs
+
+A person following a single event may therefore need to switch repeatedly between platforms in order to understand what is currently happening.
+
+====== Irregular Timing and Delay
+
+Update timing differs significantly between sources.
+
+Observed patterns include:
+
+* scores being entered manually several minutes after they occur
+* halftime and final statuses appearing long after users already know the outcome
+* standings tables updated only once every several days
+* social media stories disappearing before later verification is possible
+* game postponements communicated through comments instead of official announcements
+
+As a result, two sources consulted simultaneously may describe different states of the same sporting event.
+
+====== Inconsistency and Incompleteness
+
+Information may also vary in accuracy, detail, and completeness.
+
+Examples observed during project research include:
+
+* conflicting scores reported by different pages
+* missing opponent names in score posts
+* standings tables without update timestamps
+* posts identifying games as final while additional play was still occurring
+* score graphics without indication of sport category, league, or season
+* schedule posts edited after publication without explanation
+
+These inconsistencies often arise from manual reporting practices, differing publication priorities, delayed corrections, and lack of synchronized reporting procedures.
+
+====== Consequences for People in the Domain
+
+The current information environment affects different groups differently.
+
+* fans and families may struggle to determine which updates are dependable during active games
+* players and coaches may verify schedules and standings through multiple sources before relying on them
+* leagues and organizers may find outdated information continuing to circulate after corrections occur
+* reporters and community contributors may prioritize speed over confirmation during live events
+
+Following local sports therefore frequently requires interpretation, comparison, and repeated cross-checking instead of consultation of a single dependable source.
