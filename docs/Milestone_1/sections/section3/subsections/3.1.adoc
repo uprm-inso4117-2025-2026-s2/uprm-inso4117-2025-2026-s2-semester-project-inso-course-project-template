@@ -1,0 +1,82 @@
+== *Analytic Part*
+
+=== *Concept Analysis*
+
+NOTE: *Milestone 2 Update:* The previous version listed domain entities and "core tensions" without showing derivation from the rough sketch. Events were listed without explanation of how they were identified. This revision shows explicitly how each concept was derived from concrete stakeholder statements in section 2.1.1.
+
+==== *From Raw Observations to Concepts*
+
+The rough sketch (section 2.1.1) contains specific observations from five patient personas, two clinic staff personas, two provider personas, and one insurance coordinator persona. Below we show how recurring specifics led to shared abstractions.
+
+===== Deriving the Appointment and Time Slot concepts
+
+Carmen (patient, 67): _"I kept dialing for almost an hour. When someone finally answered, they said the next available appointment was in three months."_
+
+Miguel (patient, 34): _"I can't always call during work hours. By the time I get out, the office is closed."_
+
+Laura (clinic administrator): _"If someone cancels, we try to call another patient from memory, but not everyone picks up. We use a notebook and a spreadsheet, just to be safe."_
+
+Holding these side by side: Carmen's statement concerns a specific consultation she is trying to secure at a specific point in time. Miguel's statement concerns temporal access to the scheduling process itself. Laura's statement concerns what happens to a specific block of time when a patient cancels.
+
+*Abstraction derived:* There is a thing — distinct from the appointment itself — that represents a reservable interval in a provider's schedule. We call this a *Time Slot*. An *Appointment* is the binding of a patient to a Time Slot. Laura's "trying to call another patient" is the redistribution of a freed Time Slot. These two concepts are distinct and both necessary.
+
+*Concept not accepted:* We considered calling the time slot an "opening" (from Carmen's description) but decided "time slot" is more precise because it captures the discrete, fixed-duration nature of the interval.
+
+===== Deriving the Waitlist concept
+
+Natalia (patient, university student): _"I joined a waitlist once, but nobody ever told me if I moved up or not. I didn't know whether to wait or book somewhere else."_
+
+Laura: _"If someone cancels, we try to call another patient from memory."_
+
+Holding these side by side: Natalia confirms that a waitlist concept exists in the domain. Laura confirms that the redistribution of freed slots is a real administrative activity. Natalia's complaint — "nobody told me if I moved up" — reveals a property: the waitlist has an ordering, and that ordering should be observable by patients on the list.
+
+*Abstraction derived:* A *Waitlist* is an ordered collection of patients waiting for a Time Slot to become available. The order must be defined by an explicit rule (first-come-first-served, urgency, or another configurable criterion). See also the validation finding from Ana Rivera (section 3.2): clinics do not always use first-come-first-served; the ordering rule must be configurable.
+
+===== Deriving the Consultation Type concept
+
+Dr. Rivera (cardiologist): _"My schedule looks full weeks ahead, but sometimes there are no-shows. Other days, appointments take longer than expected, and everything runs late."_
+
+Ana Rivera (validation session, section 3.2): _"We have different types — revisita (15 min), primera vista (45 min), procedimiento (60 min)."_
+
+*Abstraction derived:* A *Consultation Type* classifies a visit and determines its expected duration. Uniform slot lengths cause schedule drift when appointment types have different durations. The Time Slot must carry a consultation type so that the allocated length matches the expected duration.
+
+===== Deriving the Referral and Insurance Authorization concepts
+
+Marcos (insurance coordinator): _"Sometimes we have to confirm insurance authorization before finalizing an appointment. If approval takes too long, the slot might already be given to someone else."_
+
+Elena (patient, caregiver): _"If one appointment changes, everything else has to move too."_ (The context was coordinating primary doctor, specialist, and lab tests — the specialist visit required a referral from the primary doctor.)
+
+*Abstraction derived:* Some appointments have *preconditions* that must be satisfied before they can be confirmed. Two types of preconditions were identified: a *Referral* (authorization from a provider to consult a specialist) and an *Insurance Authorization* (carrier approval for coverage). These must be modeled explicitly because they affect whether an appointment can transition to Confirmed state.
+
+===== Deriving the No-Show event
+
+Dr. Morales (general practitioner): _"Some patients book multiple appointments just in case, then cancel last minute. I understand why they do it — they're afraid of losing the slot — but it makes scheduling unpredictable."_
+
+Dr. Rivera: _"Sometimes there are no-shows."_
+
+*Abstraction derived:* A *No-Show* is an event in the domain: the appointment time passes without the patient attending and without a prior cancellation. It differs from a Cancellation in that it does not free the slot for reassignment — the slot is lost. No-show frequency affects clinic capacity planning and informs whether policies like overbooking or appointment limits make sense.
+
+==== *Concept Relationships*
+
+The primary relationships in the domain, derived from the analysis above:
+
+* A Patient requests an Appointment (action: `requestAppointment`).
+* An Appointment reserves a Time Slot (postcondition of `confirmAppointment`).
+* A Healthcare Provider offers multiple Time Slots within a Schedule.
+* A Healthcare Provider operates within one or more Clinics, with a separate Schedule per Clinic.
+* A Cancellation by a Patient or Clinic releases the associated Time Slot (action: `cancelAppointment`).
+* A Cancellation may trigger reassignment of the freed Time Slot to a Waitlisted Patient.
+* A Referral may constrain an Appointment from transitioning to Confirmed state.
+* An Insurance Authorization may constrain an Appointment from transitioning to Confirmed state.
+* A No-Show preserves the Appointment record but does not free the Time Slot.
+* A Patient may join a Waitlist for a given Specialty when no Time Slots are immediately available.
+
+These relationships are reflected in the function signatures in section 2.1.5 and the domain requirements in section 2.2.3.
+
+==== *Concepts Considered and Rejected*
+
+* *"Walk-in arrival"* — raised in the rough sketch from Miguel's behavior of going in person. This was discussed but not included as a first-class domain concept because it is a degenerate case of the request flow (patient arrives physically and an available slot is assigned on the spot). The same `requestAppointment` + `confirmAppointment` operations apply; no additional concept is needed.
+
+* *"Informal priority list"* — Laura's notebook constitutes an informal waitlist. We absorbed this into the formal Waitlist concept with a configurable ordering rule, rather than modeling informality as a separate concept.
+
+* *"Schedule drift"* — the accumulation of delays when appointments run long. This is an emergent phenomenon, not a domain entity. It is relevant to the Consultation Type concept (correct durations reduce drift) but does not need its own term.
